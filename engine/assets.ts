@@ -1,7 +1,6 @@
 const BLOB_PREFIX =
   "https://qokbynptuwcxxogg.public.blob.vercel-storage.com/partners/";
 
-/** Resolve a brand logo filename to a display URL. */
 export function resolveLogo(filename: string | null | undefined): string {
   if (!filename) return "/placeholder.svg";
   if (filename.startsWith("/")) return filename;
